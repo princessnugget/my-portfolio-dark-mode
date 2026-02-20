@@ -1,0 +1,328 @@
+#character {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 50px; /* adjust to your character size */
+  height: 50px; /* adjust to your character size */
+}
+body {
+  background-color: rgb(255, 210, 225);
+}
+ /*
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgb(255, 210, 225);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: gray;
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+
+nav a.active,
+nav a:hover {
+    background-color: #f95490;
+    color: white;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-image: url('download\ \(2\).jpg'); 
+  background-size: cover;
+  background-position: center;
+  transition: background-color 0.3s, color 0.3s;
+  color: #111; /* default text color for light mode */
+  position: relative;
+}
+
+/* Dark overlay effect */
+body.dark-mode::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); /* adjusts darkness */
+  z-index: -1;
+}
+
+body.dark-mode {
+  color: #e0e0e0; /* text color in dark mode */
+}
+
+/* Optional: style the toggle button */
+#themeToggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #111;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode #themeToggle {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+/* HERO */
+.hero {
+    padding: 100px 20px;
+    background-image: url(download\ \(2\).jpg);
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #f363a6;
+    .hero h1 {
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+}
+.hero h1 span {
+    display: inline-block;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.hero p {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #ff6fa5;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(255, 105, 160, 0.3);
+}
+
+button:hover {
+    background-color: #e0558c;
+}
+a.email-link {
+    color: #fff9fc;
+    text-decoration: none;
+    font-weight: 600;
+    font-style: italic;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+a.email-link:hover {
+    border-bottom: 1px solid #d14a86;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-image: url('download\ \(2\).jpg'); 
+  background-size: cover;
+  background-position: center;
+  transition: background-color 0.3s, color 0.3s;
+  color: #111; /* default text color for light mode */
+  position: relative;
+}
+
+/* PORTFOLIO */
+.portfolio-section {
+    padding: 50px 20px;
+}
+
+.portfolio-section h1 {
+    color: #d14a86;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    height: 300px;
+    background-color: #fcd6e6;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+}
+
+.card:hover {
+    transform: translate(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 50px;
+    padding: 15px;
+    background-color: #ff6fa5;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+body {
+  background-image: url('download\ \(2\).jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ABOUT ME */
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 80px 20px;
+  
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    .about {
+    position: relative; /* stickers float inside this section */
+}
+
+/* Generic sticker style */
+.sticker {
+    position: absolute;
+    width: 100px; /* adjust per sticker */
+}
+
+/* Sticker positions */
+#sticker1 {
+    bottom: 20px;
+    right: 10px;
+}
+
+#sticker2 {
+    top: 50px;
+    left: 30px;
+}
+
+.sticker img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.about-text {
+    flex: 1 1 400px;
+    text-align: left;
+    color: #333;
+}
+
+.about-text h2 {
+    color: #d14a86;
+}
+
+.about-image {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.my-photo {
+    text-align: center;
+    margin-top: 40px;
+    transition: transform 0.3s ease;
+}
+
+.my-photo:hover {
+    transform: scale(1.05);
+}
+
+.my-photo img {
+    width: 180px;             /* adjust size */
+    height: 180px;
+    border-radius: 20px;      /* rounded corners for soft aesthetic */
+    border: 4px solid #f39ebd; /* frame color matches your theme */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.my-photo h3 {
+    margin-top: 12px;
+    font-size: 20px;
+    color: #d14a86;
+    font-weight: 600;
+}
+.my-photo img:hover {
+    transform: translateY(-8px) scale(1.05) rotate(-2deg);
+    transform: translateX(-10px) scale(1.05) rotate(2deg);
+}
